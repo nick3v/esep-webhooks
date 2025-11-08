@@ -1,0 +1,7 @@
+/Users/nick/School/Enterprise/A10/EsepWebhook/src/EsepWebhook/bin/Release/net8.0/publish/EsepWebhook.deps.json
+/Users/nick/School/Enterprise/A10/EsepWebhook/src/EsepWebhook/bin/Release/net8.0/publish/EsepWebhook.runtimeconfig.json
+/Users/nick/School/Enterprise/A10/EsepWebhook/src/EsepWebhook/bin/Release/net8.0/publish/EsepWebhook.pdb
+/Users/nick/School/Enterprise/A10/EsepWebhook/src/EsepWebhook/bin/Release/net8.0/publish/Amazon.Lambda.Core.dll
+/Users/nick/School/Enterprise/A10/EsepWebhook/src/EsepWebhook/bin/Release/net8.0/publish/Amazon.Lambda.Serialization.SystemTextJson.dll
+/Users/nick/School/Enterprise/A10/EsepWebhook/src/EsepWebhook/bin/Release/net8.0/publish/Newtonsoft.Json.dll
+/Users/nick/School/Enterprise/A10/EsepWebhook/src/EsepWebhook/bin/Release/net8.0/publish/EsepWebhook.dll
